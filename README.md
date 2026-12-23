@@ -1,6 +1,4 @@
-▄▖                ▄▖▌     ▌ 
-▙▖▚▘▛▌▛▌▛▘▌▌▛▘█▌  ▌ ▛▌█▌▛▘▙▘
-▙▖▞▖▙▌▙▌▄▌▙▌▌ ▙▖  ▙▖▌▌▙▖▙▖▛▖
+# Exposure check
 
 **What does the internet already know about your IP address?**
 
