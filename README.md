@@ -7,7 +7,8 @@ known CVEs on a public IPv4 address, rates the risk and has a local AI explain i
 No API keys. No bill. No packets sent to the target.
 
 ## Quick start
-Everything here was made and tested on a linux machine but the same steps should also apply for Mac and Windows (i probably lol)
+Everything here was made and tested on a linux machine but the same steps should also apply for Mac and Windows (probably lol)
+
 You need [uv](https://docs.astral.sh/uv/) and [Ollama](https://ollama.com).
 
     ollama pull llama3.2 
